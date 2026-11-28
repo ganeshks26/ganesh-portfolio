@@ -120,6 +120,33 @@ footer { padding-bottom: 24px; }
   .socials a { font-size: .75rem; gap: 4px; padding-inline: 7px; }
   .socials svg { width: 14px; height: 14px; }
 }
+
+@media (min-width: 900px) {
+  .wrap { width: min(1160px, calc(100% - 80px)); }
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .93fr);
+    gap: clamp(28px, 4vw, 60px);
+    align-items: start;
+    padding-block: 36px 28px;
+  }
+  .hero { padding-block: 10px 28px; }
+  h1 { font-size: clamp(3.8rem, 6vw, 6.25rem); }
+  .name-note { margin-top: 16px; }
+  .role { margin-top: 16px; }
+  .profile .row { grid-template-columns: 1fr; gap: 8px; padding-block: 19px; }
+  .profile h2, .journey h2, footer h2 { font-size: 1.85rem; }
+  .journey { border-top: 0; padding: 10px 0 0; }
+  .route-map { margin-top: 13px; }
+  footer .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+    padding-block: 18px;
+  }
+}
 </style>
 </head>
 <body>
@@ -129,6 +156,7 @@ footer { padding-bottom: 24px; }
 <button id="theme-toggle" type="button" hidden>Dark mode</button>
 </header>
 <main>
+<div class="profile">
 <section class="hero" aria-labelledby="name">
 <h1 id="name">Ganesh <span>K S</span></h1>
 <p class="name-note"><span><strong>K</strong> Kodase</span><span><strong>S</strong> Sunderkumar</span></p>
@@ -143,6 +171,7 @@ footer { padding-bottom: 24px; }
 <p>I like to get out for a run or spend time in the pool.</p>
 </section>
 
+</div>
 <section class="journey" aria-labelledby="journey-title">
 <h2 id="journey-title">Places that shaped me</h2>
 <figure class="route-map">
