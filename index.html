@@ -144,7 +144,7 @@ h2 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.35rem); letter-spacing: -.045em
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, .93fr);
     grid-template-rows: auto 1fr;
-    gap: 0 clamp(28px, 4vw, 60px);
+    gap: 0 clamp(24px, 2.7vw, 38px);
     align-items: start;
     padding-block: 36px 28px;
   }
@@ -193,12 +193,12 @@ h2 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.35rem); letter-spacing: -.045em
 @media (min-width: 900px) {
   .hero {
     display: grid;
-    grid-template-columns: minmax(0, max-content) clamp(96px, 10.5vw, 142px);
-    justify-content: start;
+    container-type: inline-size;
+    grid-template-columns: minmax(0, 1fr) minmax(96px, 26%);
     align-items: center;
     gap: clamp(14px, 1.7vw, 22px);
   }
-  .hero h1 { font-size: clamp(2.9rem, 4.7vw, 5rem); }
+  .hero h1 { font-size: clamp(2.65rem, 13.8cqw, 5.6rem); }
   .portrait-frame { margin: 0; }
 }
 </style>
