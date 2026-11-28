@@ -98,6 +98,26 @@ footer { padding-bottom: 24px; }
 @media (max-width: 580px) {
   .row { grid-template-columns: 1fr; }
 }
+
+.journey { border-top: 1px solid var(--rule); padding-block: clamp(28px, 5vw, 50px); }
+.journey-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(20px, 5vw, 48px); align-items: center; margin-top: 20px; }
+.route-map { margin: 0; border: 1px solid var(--rule); border-radius: 16px; padding: 10px; background: color-mix(in srgb, var(--accent) 5%, var(--paper)); }
+.route-map svg { display: block; width: 100%; height: auto; }
+.route-map text { fill: var(--ink); font: 600 15px system-ui, sans-serif; }
+.route-map figcaption { padding: 0 8px 5px; color: var(--muted); font-size: .8rem; }
+.stops { margin: 0; padding-left: 25px; }
+.stops li { padding: 5px 0 5px 5px; color: var(--muted); }
+.stops li::marker { color: var(--accent); font: 600 .85rem ui-monospace, monospace; }
+.stops strong { color: var(--ink); }
+.socials { flex-wrap: nowrap; }
+@media (max-width: 660px) {
+  .journey-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 400px) {
+  .socials { gap: 5px; }
+  .socials a { font-size: .75rem; gap: 4px; padding-inline: 7px; }
+  .socials svg { width: 14px; height: 14px; }
+}
 </style>
 </head>
 <body>
@@ -118,6 +138,36 @@ footer { padding-bottom: 24px; }
 <section class="row" aria-labelledby="interests">
 <h2 id="interests">Away from my desk</h2>
 <p>I like to get out for a run or spend time in the pool.</p>
+</section>
+
+<section class="journey" aria-labelledby="journey-title">
+<h2 id="journey-title">My journey through Karnataka</h2>
+<div class="journey-layout">
+<figure class="route-map">
+<svg viewBox="0 0 400 238" aria-hidden="true" focusable="false">
+<defs>
+<pattern id="map-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="var(--rule)" opacity=".55"/></pattern>
+</defs>
+<rect width="400" height="238" rx="10" fill="url(#map-grid)"/>
+<path d="M146 119C112 97 87 76 78 45C55 90 57 157 72 191M78 45C218 59 253 108 281 183C237 159 195 140 146 119" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="5 5"/>
+<g fill="var(--paper)" stroke="var(--accent)" stroke-width="2.5">
+<circle cx="78" cy="45" r="5"/><circle cx="146" cy="119" r="5"/><circle cx="72" cy="191" r="5"/><circle cx="281" cy="183" r="5"/>
+</g>
+<text x="91" y="42">Belagavi</text>
+<text x="158" y="111">Ripponpete</text>
+<text x="84" y="213">Mangaluru</text>
+<text x="293" y="178">Bengaluru</text>
+</svg>
+<figcaption>Illustrated route · not to scale</figcaption>
+</figure>
+<ol class="stops">
+<li><strong>Ripponpete</strong> · Where I grew up and still call home</li>
+<li><strong>Belagavi</strong> · Classes 1–10</li>
+<li><strong>Mangaluru</strong> · Classes 11–12 at Alva’s</li>
+<li><strong>Belagavi</strong> · Back for engineering</li>
+<li><strong>Bengaluru</strong> · Where I work now</li>
+</ol>
+</div>
 </section>
 </main>
 <footer>
