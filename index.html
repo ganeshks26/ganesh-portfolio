@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ganesh K S, a frontend developer in Bengaluru building software for logistics and exploring live location tracking.">
+<meta name="theme-color" content="#f6f4ee">
+<title>Ganesh K S — Frontend Developer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23234b38'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-size='24' font-family='sans-serif' fill='white'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--paper:#f6f4ee;--ink:#1b2920;--green:#234b38;--muted:#536156;--rule:#d2d7ca;--lime:#e3f994}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.27em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #367755;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.mono,.label{font:600 .75rem/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+header{border-bottom:1px solid var(--rule)}
+header .wrap,footer .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:12px}
+nav{display:flex;gap:clamp(12px,3vw,32px);flex-wrap:wrap}
+nav a,.brand{text-decoration:none}
+nav a:hover,.brand:hover{text-decoration:underline}
+.brand{font-weight:750}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(32px,6vw,92px);padding-block:clamp(54px,9vw,124px)}
+.label{color:var(--green);margin:0 0 14px}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.055em;line-height:.98;margin:0}
+h1{font-size:clamp(3.4rem,8vw,7.4rem)}
+h1 em{color:var(--green);font-weight:400}
+h2{font-size:clamp(2.7rem,5vw,4.8rem)}
+.intro{max-width:44ch;color:var(--muted);margin:24px 0 28px;font-size:1.1rem}
+.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.button{display:inline-block;background:var(--green);color:white;padding:11px 17px;border-radius:4px;text-decoration:none;font-weight:650}
+.button:hover{background:#173829}
+.journey{margin:0;background:#dde8d6;border:1px solid #c4d0ba;position:relative;overflow:hidden;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;padding:22px;color:var(--green);background-image:linear-gradient(#234b3814 1px,transparent 1px),linear-gradient(90deg,#234b3814 1px,transparent 1px);background-size:24px 24px}
+.journey canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.portrait{position:absolute;top:20px;right:20px;width:56px;height:56px;border-radius:50%;border:2px solid var(--paper);background:#b7caac}
+.journey .label,.journey figcaption{position:relative;margin:0;align-self:flex-start;background:#dde8d6;padding:4px 7px}
+.journey figcaption{font-size:.82rem}
+.section{border-top:1px solid var(--rule);padding-block:clamp(45px,7vw,78px)}
+.split{display:grid;grid-template-columns:1fr 1.45fr;gap:32px}
+.entry+.entry{margin-top:26px;padding-top:24px;border-top:1px solid var(--rule)}
+h3{margin:0 0 6px;font-size:1.23rem}
+.entry p,.about p{margin:0 0 12px;color:var(--muted);max-width:57ch}
+.tags{display:flex;gap:8px;list-style:none;padding:0;margin:15px 0 0;flex-wrap:wrap}
+.tags li{padding:3px 10px;border:1px solid var(--rule);border-radius:3px;font-size:.83rem}
+.contact{background:var(--green);color:var(--paper)}
+.contact .label{color:var(--lime)}
+.contact .links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.contact a:focus-visible{outline-color:var(--lime)}
+footer{font-size:.85rem;color:var(--muted)}
+@media(max-width:740px){.hero,.split{grid-template-columns:1fr}.journey{min-height:280px}}
+@media(max-width:390px){.wrap{width:calc(100% - 32px)}nav{font-size:.87rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<a class="brand" href="#top">Ganesh K S</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+<div>
+<p class="label">Frontend developer · Bengaluru</p>
+<h1 id="hero-title">Interfaces for<br><em>things in motion.</em></h1>
+<p class="intro">I’m Ganesh. I build dashboards for logistics teams at Locus, and I’m exploring how to turn a phone’s GPS updates into a journey you can revisit.</p>
+<div class="actions"><a class="button" href="#work">Explore my work ↓</a><a href="https://github.com/ganeshks26">GitHub ↗</a></div>
+</div>
+<figure class="journey">
+<canvas aria-hidden="true"></canvas>
+<p class="label">Karnataka, India</p>
+<img class="portrait" src="https://avatars.githubusercontent.com/u/91612914?v=4&amp;s=112" width="56" height="56" alt="" referrerpolicy="no-referrer" hidden>
+<figcaption>Shivamogga district → Bengaluru</figcaption>
+</figure>
+</section>
+<section class="section wrap split" id="work" aria-labelledby="work-title">
+<div><p class="label">Work &amp; projects</p><h2 id="work-title">What I build</h2></div>
+<div>
+<article class="entry">
+<h3>Logistics dashboards at Locus</h3>
+<p>I work on frontend tools for planning deliveries, tracking orders, and investigating what happened when an operation goes off plan. I’m especially interested in the details that make a dashboard easier to trust, like filters that match exports and status updates that reflect what actually happened.</p>
+<ul class="tags" aria-label="Technologies"><li>React</li><li>Webpack</li></ul>
+</article>
+<article class="entry">
+<h3>Live Tracking System</h3>
+<p>A personal project exploring background GPS on Android, a live location view, and saved journeys you can revisit on the web.</p>
+<a href="https://github.com/ganeshks26/live-tracking-system">View project on GitHub ↗</a>
+<ul class="tags" aria-label="Technologies"><li>Kotlin</li><li>Jetpack Compose</li></ul>
+</article>
+</div>
+</section>
+<section class="section wrap split about" id="about" aria-labelledby="about-title">
+<div><p class="label">About me</p><h2 id="about-title">Beyond the UI</h2></div>
+<div>
+<p>I’m from Ripponpete in Shivamogga district and now live in Bengaluru. I started with frontend, and on-call work made me curious about what happens after a request leaves the browser. I’m learning how APIs, queues, and background jobs shape what people see on screen.</p>
+<p>Away from my desk, I like swimming and getting out for a run.</p>
+</div>
+</section>
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+<div class="wrap split">
+<div><p class="label">Contact</p><h2 id="contact-title">Let’s connect.</h2></div>
+<div class="links"><a href="https://github.com/ganeshks26">Find me on GitHub ↗</a></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Ganesh K S · Bengaluru, India</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const portrait = document.querySelector(".portrait");
+const showPortrait = () => { portrait.hidden = false; };
+if (portrait.complete && portrait.naturalWidth) showPortrait();
+portrait.addEventListener("load", showPortrait);
+
+const canvas = document.querySelector(".journey canvas");
+const context = canvas.getContext("2d");
+
+function drawRoute() {
+  const {width, height} = canvas.getBoundingClientRect();
+  const scale = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  context.scale(scale, scale);
+
+  const points = [[.14,.35],[.24,.35],[.29,.43],[.42,.43],[.48,.61],[.61,.61],[.70,.73],[.84,.73]];
+  context.beginPath();
+  points.forEach(([x,y], index) => {
+    if (index === 0) context.moveTo(x * width, y * height);
+    else context.lineTo(x * width, y * height);
+  });
+  context.strokeStyle = "#325f47";
+  context.lineWidth = 3;
+  context.lineJoin = "round";
+  context.stroke();
+
+  [points[0], points.at(-1)].forEach(([x,y]) => {
+    context.beginPath();
+    context.arc(x * width, y * height, 7, 0, Math.PI * 2);
+    context.fillStyle = "#e3f994";
+    context.fill();
+    context.stroke();
+  });
+}
+
+if (context) {
+  drawRoute();
+  new ResizeObserver(drawRoute).observe(canvas);
+}
+</script>
+</body>
+</html>
