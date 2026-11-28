@@ -53,9 +53,8 @@ header { padding-block: 24px 18px; border-bottom: 1px solid var(--rule); }
   font: 600 .78rem/1.4 ui-monospace, monospace;
   letter-spacing: .075em;
 }
-.location { color: var(--muted); text-transform: none; }
-.header-link { font: 600 .88rem/1.4 system-ui, sans-serif; text-decoration: none; }
-.header-link:hover { text-decoration: underline; }
+.location { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); }
+.location svg { width: 17px; height: 17px; color: var(--accent); }
 button {
   background: transparent;
   border: 1px solid var(--rule);
@@ -104,13 +103,13 @@ footer { padding-bottom: 24px; }
 <body>
 <div class="wrap">
 <header>
-<a class="header-link" href="#connect">Connect</a>
+<span class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>Bengaluru</span>
 <button id="theme-toggle" type="button" hidden>Dark mode</button>
 </header>
 <main>
 <section class="hero" aria-labelledby="name">
 <h1 id="name">Ganesh <span>K S</span></h1>
-<p class="role">Full-stack developer <span class="location">· Bengaluru</span></p>
+<p class="role">Full-stack developer</p>
 </section>
 <section class="row" aria-labelledby="curiosity">
 <h2 id="curiosity">What I’m curious about</h2>
@@ -128,7 +127,6 @@ footer { padding-bottom: 24px; }
 <li><a href="https://github.com/ganeshks26"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</a></li>
 <li><a href="https://www.linkedin.com/in/ganesh-k-s-7bb435228/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10.2v6.5m4.5 0v-6.5m0 2.7a2.6 2.6 0 0 1 5.2 0v3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="7" cy="7.2" r="1.1" fill="currentColor"/></svg>LinkedIn</a></li>
 <li><a href="https://www.instagram.com/ganesh_.k_.s"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.4" cy="6.8" r="1.1" fill="currentColor"/></svg>Instagram</a></li>
-<li><a href="https://strava.app.link/IyXqvEQNq8b"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M10.8 2 4.4 14h4l2.4-4.5 2.4 4.5h4L10.8 2Zm6.5 12-2 3.8-2-3.8h-3.1l5.1 9.5 5.1-9.5h-3.1Z"/></svg>Strava</a></li>
 </ul>
 </section>
 </footer>
