@@ -3,77 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#191c18">
-<meta name="description" content="Ganesh K S, full-stack software developer in Bengaluru. React, Java, Node.js, and Android.">
-<title>Ganesh K S | Full-Stack Developer</title>
+<meta name="description" content="Ganesh K S, full-stack developer in Bengaluru. A little about what I’m curious about and what I do away from my desk.">
+<title>Ganesh K S — Full-Stack Developer</title>
+<script>
+try {
+  const theme = localStorage.getItem("ganesh-theme");
+  if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+} catch {
+  // The page can use the system theme when storage is unavailable.
+}
+</script>
 <style>
-:root { color-scheme: dark; --bg: #191c18; --text: #f3f2eb; --muted: #bcc1b7; --line: #464b41; --accent: #dcf88f; }
+:root {
+  color-scheme: light;
+  --paper: #f9f6ef;
+  --ink: #28211c;
+  --muted: #675b51;
+  --rule: #cfc3b6;
+  --accent: #a23d2b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --paper: #211d1a;
+    --ink: #f6eee5;
+    --muted: #c6b9ab;
+    --rule: #5b4d42;
+    --accent: #f2a18a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #211d1a;
+  --ink: #f6eee5;
+  --muted: #c6b9ab;
+  --rule: #5b4d42;
+  --accent: #f2a18a;
+}
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.55 system-ui, sans-serif; }
-a { color: inherit; text-underline-offset: .25em; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-.wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
-header .wrap { min-height: 70px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; border-bottom: 1px solid var(--line); }
-nav { display: flex; gap: 22px; }
-header a { text-decoration: none; }
-header a:hover { text-decoration: underline; }
-.brand { font-weight: 750; }
-.hero { padding-block: clamp(56px, 9vw, 110px) clamp(40px, 6vw, 70px); }
-.eyebrow { color: var(--accent); font: 600 .77rem/1.5 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
-h1 { font-size: clamp(3.5rem, 11vw, 8.6rem); font-weight: 740; letter-spacing: -.08em; line-height: .95; margin: 12px 0 22px; }
-.intro { margin: 0; max-width: 38ch; font-size: clamp(1.15rem, 2.5vw, 1.5rem); color: var(--muted); }
-.intro strong { color: var(--text); }
-.work { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.card { display: flex; flex-direction: column; min-height: 224px; background: #252a23; border: 1px solid var(--line); padding: clamp(20px, 4vw, 36px); border-radius: 12px; }
-.card.mobile { background: var(--accent); color: var(--bg); border-color: var(--accent); }
-h2 { font-size: clamp(1.75rem, 4vw, 2.7rem); letter-spacing: -.045em; line-height: 1.12; margin: 0 0 8px; }
-.card p { margin: 0; color: var(--muted); }
-.card.mobile p { color: #38442a; }
-.stack { list-style: none; padding: 22px 0 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.stack li { border: 1px solid currentColor; border-radius: 20px; padding: 3px 10px; font-size: .83rem; }
-.connect { margin-top: clamp(36px, 6vw, 72px); padding-block: 32px 44px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center; }
-.connect p { color: var(--muted); margin: 0; }
-.socials { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 0; }
-.socials a { display: flex; justify-content: space-between; gap: 8px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
-.socials a:hover { border-color: var(--accent); color: var(--accent); }
-@media (max-width: 620px) { .work, .connect { grid-template-columns: 1fr; } .card { min-height: 0; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+.wrap { width: min(960px, calc(100% - clamp(36px, 10vw, 112px))); margin-inline: auto; }
+a, button { color: inherit; }
+a { text-underline-offset: .3em; }
+a:hover, button:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+header, .socials { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+header { padding-block: 24px 18px; border-bottom: 1px solid var(--rule); }
+.location, .role, button {
+  font: 600 .78rem/1.4 ui-monospace, monospace;
+  letter-spacing: .075em;
+}
+.location { color: var(--muted); }
+button {
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  padding: 8px 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.hero { padding-block: clamp(64px, 12vw, 132px) clamp(52px, 9vw, 102px); }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; }
+h1 { margin: 0; font-size: clamp(3.6rem, 14vw, 9.5rem); letter-spacing: -.075em; line-height: .93; }
+h1 span { color: var(--accent); font-style: italic; white-space: nowrap; }
+.role { margin: 23px 0 0; text-transform: uppercase; color: var(--accent); }
+.row {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 1.8fr;
+  gap: 12px 40px;
+  border-top: 1px solid var(--rule);
+  padding-block: clamp(24px, 4vw, 38px);
+  align-items: baseline;
+}
+h2 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.35rem); letter-spacing: -.045em; line-height: 1.1; }
+.row p { max-width: 50ch; margin: 0; color: var(--muted); }
+.socials { justify-content: flex-start; margin: 0; padding: 0; list-style: none; }
+.socials a { font-weight: 600; }
+footer { padding-bottom: 24px; }
+@media (max-width: 580px) {
+  .row { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<a class="brand" href="#top">Ganesh K S</a>
-<nav aria-label="Main navigation"><a href="#work">Skills</a><a href="#connect">Connect</a></nav>
-</div></header>
-<main class="wrap" id="top">
+<div class="wrap">
+<header>
+<span class="location">Bengaluru</span>
+<button id="theme-toggle" type="button" hidden>Dark mode</button>
+</header>
+<main>
 <section class="hero" aria-labelledby="name">
-<p class="eyebrow">Bengaluru</p>
-<h1 id="name">Ganesh K S</h1>
-<p class="intro"><strong>Full-stack software developer.</strong> My focus is web, backend, and mobile development.</p>
+<h1 id="name">Ganesh <span>K S</span></h1>
+<p class="role">Full-stack developer</p>
 </section>
-<section class="work" id="work" aria-label="Development skills">
-<article class="card">
-<h2>Web &amp; backend</h2>
-<p>I build interfaces in React and the APIs behind them in Java and Node.js.</p>
-<ul class="stack" aria-label="Web and backend stack"><li>React</li><li>Java</li><li>Node.js</li></ul>
-</article>
-<article class="card mobile">
-<h2>Mobile apps</h2>
-
-<ul class="stack" aria-label="Mobile stack"><li>Android</li><li>Kotlin</li><li>Jetpack Compose</li></ul>
-</article>
+<section class="row" aria-labelledby="curiosity">
+<h2 id="curiosity">What I’m curious about</h2>
+<p>I like following what happens after a click, from the screen through APIs and background jobs. I work with React, Java, and Node.js.</p>
 </section>
-<section class="connect" id="connect" aria-labelledby="connect-title">
-<div>
-<h2 id="connect-title">Let’s connect</h2>
-<p>Away from the keyboard, I run and swim.</p>
-</div>
-<ul class="socials">
-<li><a href="https://github.com/ganeshks26">GitHub <span aria-hidden="true">→</span></a></li>
-<li><a href="https://www.linkedin.com/in/ganesh-k-s-7bb435228/">LinkedIn <span aria-hidden="true">→</span></a></li>
-<li><a href="https://www.instagram.com/ganesh_.k_.s">Instagram <span aria-hidden="true">→</span></a></li>
-<li><a href="https://strava.app.link/IyXqvEQNq8b">Strava <span aria-hidden="true">→</span></a></li>
-</ul>
+<section class="row" aria-labelledby="interests">
+<h2 id="interests">Away from my desk</h2>
+<p>I like to get out for a run or spend time in the pool.</p>
 </section>
 </main>
+<footer>
+<section class="row" aria-labelledby="connect">
+<h2 id="connect">Find me elsewhere</h2>
+<ul class="socials">
+<li><a href="https://github.com/ganeshks26">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/ganesh-k-s-7bb435228/">LinkedIn</a></li>
+<li><a href="https://www.instagram.com/ganesh_.k_.s">Instagram</a></li>
+<li><a href="https://strava.app.link/IyXqvEQNq8b">Strava</a></li>
+</ul>
+</section>
+</footer>
+</div>
+<script>
+const root = document.documentElement;
+const toggle = document.querySelector("#theme-toggle");
+const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+function isDark() {
+  return (root.dataset.theme ?? (systemTheme.matches ? "dark" : "light")) === "dark";
+}
+
+function updateLabel() {
+  toggle.textContent = isDark() ? "Light mode" : "Dark mode";
+}
+
+toggle.addEventListener("click", () => {
+  const theme = isDark() ? "light" : "dark";
+  root.dataset.theme = theme;
+  try {
+    localStorage.setItem("ganesh-theme", theme);
+  } catch {
+    // The toggle still works for the current page.
+  }
+  updateLabel();
+});
+
+systemTheme.addEventListener("change", updateLabel);
+updateLabel();
+toggle.hidden = false;
+</script>
 </body>
 </html>
