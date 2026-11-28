@@ -31,7 +31,6 @@ h2 { font-size: clamp(1.75rem, 4vw, 2.7rem); letter-spacing: -.045em; line-heigh
 .card.mobile p { color: #38442a; }
 .stack { list-style: none; padding: 22px 0 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .stack li { border: 1px solid currentColor; border-radius: 20px; padding: 3px 10px; font-size: .83rem; }
-.project { margin-top: 14px; align-self: start; font-weight: 650; }
 .connect { margin-top: clamp(36px, 6vw, 72px); padding-block: 32px 44px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center; }
 .connect p { color: var(--muted); margin: 0; }
 .socials { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 0; }
@@ -43,15 +42,15 @@ h2 { font-size: clamp(1.75rem, 4vw, 2.7rem); letter-spacing: -.045em; line-heigh
 <body>
 <header><div class="wrap">
 <a class="brand" href="#top">Ganesh K S</a>
-<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#connect">Connect</a></nav>
+<nav aria-label="Main navigation"><a href="#work">Skills</a><a href="#connect">Connect</a></nav>
 </div></header>
 <main class="wrap" id="top">
 <section class="hero" aria-labelledby="name">
 <p class="eyebrow">Bengaluru</p>
 <h1 id="name">Ganesh K S</h1>
-<p class="intro"><strong>Full-stack software developer.</strong> I build web interfaces, backend APIs, and Android apps.</p>
+<p class="intro"><strong>Full-stack software developer.</strong> My focus is web, backend, and mobile development.</p>
 </section>
-<section class="work" id="work" aria-label="Work and projects">
+<section class="work" id="work" aria-label="Development skills">
 <article class="card">
 <h2>Web &amp; backend</h2>
 <p>I build interfaces in React and the APIs behind them in Java and Node.js.</p>
@@ -59,9 +58,8 @@ h2 { font-size: clamp(1.75rem, 4vw, 2.7rem); letter-spacing: -.045em; line-heigh
 </article>
 <article class="card mobile">
 <h2>Mobile apps</h2>
-<p>My Android live-tracking project explores background GPS and saved journeys.</p>
+
 <ul class="stack" aria-label="Mobile stack"><li>Android</li><li>Kotlin</li><li>Jetpack Compose</li></ul>
-<a class="project" href="https://github.com/ganeshks26/live-tracking-system">Explore Live Tracking System</a>
 </article>
 </section>
 <section class="connect" id="connect" aria-labelledby="connect-title">
